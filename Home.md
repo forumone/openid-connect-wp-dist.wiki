@@ -9,11 +9,18 @@ new users are created in WordPress database.
 
 ## Installation
 
-### Manual
+### Manual ###
 
-1. Upload to the `/wp-content/plugins/` directory
-1. Activate the plugin
-1. Visit Settings > OpenID Connect and configure to meet your needs
+1. Upload to the `/wp-content/plugins/` directory.
+2. Activate the plugin.
+3. Browse to `Settings > WP-CFM` to configure.
+
+### Git Updater ###
+
+1. Download the free version, or purchase the premium version, of the [Git Updater plugin](https://git-updater.com/).
+2. Upload to the `/wp-content/plugins/` directory.
+3. Activate the plugin.
+4. Follow the plugin [installation instructions](https://git-updater.com/knowledge-base/remote-installation/) on the Git Updater website.
 
 ### Composer
 
