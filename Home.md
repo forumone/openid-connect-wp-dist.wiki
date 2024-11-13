@@ -9,14 +9,6 @@ new users are created in WordPress database.
 
 ## Installation
 
-### WordPress.org Plugin Repository
-
-1. Go to "Plugins" in your WordPress dashboard.
-2. Click on "Add New".
-3. Search for the plugin using "OpenID Connect Generic Client".
-4. Click the "Install Now" button.
-5. "Activate" the plugin.
-
 ### Manual
 
 1. Upload to the `/wp-content/plugins/` directory
