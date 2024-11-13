@@ -25,8 +25,8 @@ new users are created in WordPress database.
 
 ### Composer
 
-[OpenID Connect Generic on packagist](https://packagist.org/packages/daggerhart/openid-connect-generic)
+[OpenID Connect Generic on packagist](https://packagist.org/packages/forumone/openid-connect-wp)
 
 Installation:
 
-`composer require daggerhart/openid-connect-generic`
+`composer require forumone/openid-connect-wp`
